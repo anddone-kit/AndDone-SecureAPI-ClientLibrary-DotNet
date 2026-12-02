@@ -443,7 +443,7 @@ dotnet nuget add source --name githubanddone "https://nuget.pkg.github.com/AndDo
 ```
 2. In your .csproj file, add a package reference to:
 ```sh
-<PackageReference Include="AndDoneSecureClientLibrary" Version="1.0.0" />
+<PackageReference Include="AndDoneSecureClientLibrary" Version="1.0.3" />
 ```
    
 #### Within Visual Studio
